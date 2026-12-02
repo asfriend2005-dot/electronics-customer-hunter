@@ -1,0 +1,13 @@
+interface:
+  display_name: 电子制造业客户开发
+  short_description: 按产品、料号或制造工艺定位买方，核验采购角色与商机，给出销售跟进动作
+  default_prompt: 用 $electronics-customer-hunter 帮我按产品或工艺找客户，给出具体型号、采购角色、证据和首轮跟进建议。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
